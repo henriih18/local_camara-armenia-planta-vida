@@ -10,7 +10,7 @@
 
 
     <title>Planta Vida</title>
-    <link rel="icon" href="{{ asset('Perfilweb.png') }}" type="image/png"/>
+    <link rel="icon" href="{{ asset('Perfilweb.png') }}" type="image/png" />
     <meta content="" name="description">
     <meta content="" name="keywords">
 
@@ -24,69 +24,69 @@
         rel="stylesheet">
 
     <!-- Vendor CSS Files -->
-    <link href="{{asset('css/bootstrap.min.css')}}" rel="stylesheet">
-    <link href="{{asset('css/icofont.min.css')}}" rel="stylesheet">
-    <link href="{{asset('css/boxicons.min.css')}}" rel="stylesheet">
-    <link href="{{asset('css/animate.min.css')}}" rel="stylesheet">
-    <link href="{{asset('css/venobox.css')}}" rel="stylesheet">
-    <link href="{{asset('css/owl.carousel.min.css')}}" rel="stylesheet">
+    <link href="{{ asset('css/bootstrap.min.css') }}" rel="stylesheet">
+    <link href="{{ asset('css/icofont.min.css') }}" rel="stylesheet">
+    <link href="{{ asset('css/boxicons.min.css') }}" rel="stylesheet">
+    <link href="{{ asset('css/animate.min.css') }}" rel="stylesheet">
+    <link href="{{ asset('css/venobox.css') }}" rel="stylesheet">
+    <link href="{{ asset('css/owl.carousel.min.css') }}" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
 
 
     <!-- Template Main CSS File -->
-    <link href="{{asset('css/style.css')}}" rel="stylesheet">
+    <link href="{{ asset('css/style.css') }}" rel="stylesheet">
 
     <style>
-    .img_planta {
-        width: 30%;
-        display: block;
-        margin: auto;
-    }
-
-    #hero {
-        height: 70vh;
-    }
-
-    #hero .carousel-content {
-        margin-bottom: 15%;
-    }
-
-    #hero .carousel-control-next-icon,
-    #hero .carousel-control-prev-icon {
-        margin-bottom: 315%;
-    }
-
-    @media only screen and (max-width: 600px) {
-
         .img_planta {
-            width: 60%;
-
-        }
-
-        #logo_camara {
-            width: 40% !important;
-        }
-
-        #hero .carousel-content {
-            margin-bottom: 5%;
+            width: 30%;
+            display: block;
+            margin: auto;
         }
 
         #hero {
-            height: 600px !important;
-        }
-    }
-
-    @media (min-width: 1200px) {
-
-        .container,
-        .container-lg,
-        .container-md,
-        .container-sm,
-        .container-xl {
-            max-width: 1395px !important;
+            height: 70vh;
         }
 
-    }
+        #hero .carousel-content {
+            margin-bottom: 15%;
+        }
+
+        #hero .carousel-control-next-icon,
+        #hero .carousel-control-prev-icon {
+            margin-bottom: 315%;
+        }
+
+        @media only screen and (max-width: 600px) {
+
+            .img_planta {
+                width: 60%;
+
+            }
+
+            #logo_camara {
+                width: 40% !important;
+            }
+
+            #hero .carousel-content {
+                margin-bottom: 5%;
+            }
+
+            #hero {
+                height: 600px !important;
+            }
+        }
+
+        @media (min-width: 1200px) {
+
+            .container,
+            .container-lg,
+            .container-md,
+            .container-sm,
+            .container-xl {
+                max-width: 1395px !important;
+            }
+
+        }
     </style>
 
     <!-- =======================================================
@@ -117,7 +117,7 @@
     <!-- ======= Hero Section ======= -->
     <section id="sectionNosotros">
 
-        <div id="sectionNosotros" class="sectionNosotros" style="background: url({{ asset('img/Header_01.jpg')}});">
+        <div id="sectionNosotros" class="sectionNosotros" style="background: url({{ asset('img/Header_01.jpg') }});">
             <div>
                 <a href="/"><img src="/img/logoPlantaVida.png" width="" alt=""></a>
             </div>
@@ -131,6 +131,7 @@
             </div>
         </div>
     </section>
+
 
     <!-- Modal Bono Aporte Ambiental -->
     <div class="modal fade" id="modal_bono_aporte" role="dialog">
@@ -156,142 +157,197 @@
 
                         <div class="form-row">
 
-                            <!-- BONO APORTE AMBIENTAL -->
+                            <!-- SELECTOR DE TIPO DE SOLICITANTE -->
                             <div class="col-md-6 form-group">
                                 <div class="form-group">
-                                    <label for="nombre_apellido">Nombre(s) y Apellido(s)</label>
-                                    <input type="text" class="form-control" name="nombre_apellido" id="nombre_apellido"
-                                        placeholder="" required="">
-
-                                    @error('nombre_aprellido')
-                                    <div>{{ $message }}</div>
-                                    @enderror
+                                    <label for="solicitante_aporte">Solicitante</label>
+                                    <select class="form-control" id="solicitante_aporte" name="solicitante">
+                                        <option value="">Elija una opción</option>
+                                        <option value="pn">Persona Natural</option>
+                                        <option value="pj">Persona Jurídica</option>
+                                    </select>
                                 </div>
                             </div>
-
-                            <div class="col-md-6 form-group">
-                                <div class="form-group">
-                                    <label for="identificacion">Identificación</label>
-                                    <input type="text" class="form-control" name="identificacion" id="identificacion"
-                                        placeholder="" required="">
-
-                                    @error('identificacion')
-                                    <div>{{ $message }}</div>
-                                    @enderror
-                                </div>
-                            </div>
-
-                            <div class="col-md-6 form-group">
-                                <div class="form-group">
-                                    <label for="direccion">Dirección</label>
-                                    <input type="text" class="form-control" name="direccion" id="direccion"
-                                        placeholder="" required="">
-
-                                    @error('direccion')
-                                    <div>{{ $message }}</div>
-                                    @enderror
-                                </div>
-                            </div>
-
-                            <div class="col-md-6 form-group">
-                                <div class="form-group">
-                                    <label for="departamento">Departamento</label>
-                                    <input type="text" class="form-control" id="departamento" name="departamento"
-                                        placeholder="">
-
-                                    @error('departamento')
-                                    <div>{{ $message }}</div>
-                                    @enderror
-                                </div>
-                            </div>
-
-                            <div class="col-md-6 form-group">
-                                <div class="form-group">
-                                    <label for="municipio">Municipio</label>
-                                    <input type="text" class="form-control" id="municipio" name="municipio"
-                                        placeholder="">
-
-
-                                    @error('municipio')
-                                    <div>{{ $message }}</div>
-                                    @enderror
-                                </div>
-                            </div>
-
-                            <div class="col-md-6 form-group">
-                                <div class="form-group">
-                                    <label for="telefono">Teléfono</label>
-                                    <input type="text" class="form-control" name="telefono" id="telefono" placeholder=""
-                                        required="">
-
-
-                                    @error('telefono')
-                                    <div>{{ $message }}</div>
-                                    @enderror
-                                </div>
-                            </div>
-
-
-                            <div class="col-md-6 form-group">
-                                <div class="form-group">
-                                    <label for="correo electronico">Correo Electrónico</label>
-                                    <input type="email" class="form-control" id="correo_electronico"
-                                        name="correo_electronico" placeholder="name@example.com">
-
-
-                                    @error('correo_electronico')
-                                    <div>{{ $message }}</div>
-                                    @enderror
-                                </div>
-                            </div>
-
-                            <div class="col-md-6 form-group">
-                                <div class="form-group">
-                                    <label for="cantidad arboles">Fecha de expedición del certificado</label>
-                                    <input type="date" class="form-control" name="fecha_expedicion"
-                                        id="fecha_expedicion" placeholder="" required>
-
-
-                                    @error('fecha_expedicion')
-                                    <div>{{ $message }}</div>
-                                    @enderror
-                                </div>
-                            </div>
-
-                            <div class="col-md-6 form-group">
-                                <div class="form-group">
-                                    <label for="cantidad arboles">Cantidad Arboles</label>
-                                    <input type="number" class="form-control" name="cantidad_arboles"
-                                        id="cantidad_arboles" placeholder="" required>
-
-
-                                    @error('cantidad_arboles')
-                                    <div>{{ $message }}</div>
-                                    @enderror
-                                </div>
-                            </div>
-
-
 
                         </div>
 
+                        <!-- PERSONA NATURAL -->
+                        <div class="container" id='aporte_persona_natural'
+                            style="border: solid; padding: 3%; margin-bottom: 3%; display:none">
 
-                        <div class="container" style="border: solid; padding: 3%; margin-bottom: 3%;">
+                            <h2 style="text-align:center">Datos del Solicitante Persona Natural</h2>
+
+                            <div class="form-row">
+                                <div class="col-md-6 form-group">
+                                    <div class="form-group">
+                                        <label for="nombre_apellido">Nombre(s) y Apellido(s)</label>
+                                        <input type="text" class="form-control" name="nombre_apellido"
+                                            id="nombre_apellido_aporte" placeholder="" required="">
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 form-group">
+                                    <div class="form-group">
+                                        <label for="identificacion">Identificación</label>
+                                        <input type="text" class="form-control" name="identificacion"
+                                            id="identificacion_aporte" placeholder="" required="">
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 form-group">
+                                    <div class="form-group">
+                                        <label for="direccion">Dirección</label>
+                                        <input type="text" class="form-control" name="direccion_pn"
+                                            id="direccion_pn_aporte" placeholder="" required="">
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 form-group">
+                                    <div class="form-group">
+                                        <label for="departamento">Departamento</label>
+                                        <input type="text" class="form-control" id="departamento_pn_aporte"
+                                            name="departamento_pn" placeholder="">
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 form-group">
+                                    <div class="form-group">
+                                        <label for="municipio">Municipio</label>
+                                        <input type="text" class="form-control" id="municipio_pn_aporte"
+                                            name="municipio_pn" placeholder="">
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 form-group">
+                                    <div class="form-group">
+                                        <label for="telefono">Teléfono</label>
+                                        <input type="text" class="form-control" name="telefono_pn"
+                                            id="telefono_pn_aporte" placeholder="" required="">
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 form-group">
+                                    <div class="form-group">
+                                        <label for="correo_electronico">Correo Electrónico</label>
+                                        <input type="email" class="form-control" id="correo_pn_aporte"
+                                            name="correo_pn" placeholder="name@example.com">
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 form-group">
+                                    <div class="form-group">
+                                        <label for="cantidad_arboles">Fecha de expedición del certificado</label>
+                                        <input type="date" class="form-control" name="fecha_expedicion"
+                                            id="fecha_expedicion_aporte" placeholder="">
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 form-group">
+                                    <div class="form-group">
+                                        <label for="cantidad_arboles">Cantidad Árboles</label>
+                                        <input type="number" class="form-control" name="cantidad_arboles"
+                                            id="cantidad_arboles_aporte" placeholder="">
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- PERSONA JURIDICA -->
+                        <div class="container" id='aporte_persona_juridica'
+                            style="border: solid; padding: 3%; margin-bottom: 3%; display:none">
+
+                            <h2 style="text-align:center">Datos del Solicitante Persona Jurídica</h2>
+
+                            <div class="form-row">
+                                <div class="col-md-6 form-group">
+                                    <div class="form-group">
+                                        <label for="razon_social">Razón Social</label>
+                                        <input type="text" class="form-control" name="razon_social"
+                                            id="razon_social_aporte" placeholder="" required="">
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 form-group">
+                                    <div class="form-group">
+                                        <label for="nit">Nit</label>
+                                        <input type="text" class="form-control" name="nit" id="nit_aporte"
+                                            placeholder="" required="">
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 form-group">
+                                    <div class="form-group">
+                                        <label for="direccion">Dirección</label>
+                                        <input type="text" class="form-control" name="direccion_pj"
+                                            id="direccion_pj_aporte" placeholder="" required="">
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 form-group">
+                                    <div class="form-group">
+                                        <label for="departamento">Departamento</label>
+                                        <input type="text" class="form-control" id="departamento_pj_aporte"
+                                            name="departamento_pj" placeholder="">
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 form-group">
+                                    <div class="form-group">
+                                        <label for="municipio">Municipio</label>
+                                        <input type="text" class="form-control" id="municipio_pj_aporte"
+                                            name="municipio_pj" placeholder="">
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 form-group">
+                                    <div class="form-group">
+                                        <label for="telefono">Teléfono</label>
+                                        <input type="text" class="form-control" name="telefono_pj"
+                                            id="telefono_pj_aporte" placeholder="" required="">
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 form-group">
+                                    <div class="form-group">
+                                        <label for="correo_electronico">Correo Electrónico</label>
+                                        <input type="email" class="form-control" id="correo_pj_aporte"
+                                            name="correo_pj" placeholder="name@example.com">
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 form-group">
+                                    <div class="form-group">
+                                        <label for="cantidad_arboles">Fecha de expedición del certificado</label>
+                                        <input type="date" class="form-control" name="fecha_expedicion_pj"
+                                            id="fecha_expedicion_pj_aporte" placeholder="">
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 form-group">
+                                    <div class="form-group">
+                                        <label for="cantidad_arboles">Cantidad Árboles</label>
+                                        <input type="number" class="form-control" name="cantidad_arboles_pj"
+                                            id="cantidad_arboles_pj_aporte" placeholder="">
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- SECCION FACTURAR -->
+                        <div class="container" id='aporte_facturar'
+                            style="border: solid; padding: 3%; margin-bottom: 3%; display:none">
 
                             <h2 style="text-align:center">FACTURAR</h2>
-
 
                             <div class="form-row">
 
                                 <div class="col-md-6 form-group">
                                     <div class="form-group">
-                                        <label for="identificacion">Nit o Cedula</label>
+                                        <label for="identificacion">Nit o Cédula</label>
                                         <input type="text" class="form-control" name="identificacion_facturar"
-                                            id="identificacion_facturar" placeholder="">
-
-                                        @error('identificacion_facturar')
-                                        <div>{{ $message }}</div>
-                                        @enderror
+                                            id="identificacion_facturar_aporte" placeholder="">
                                     </div>
                                 </div>
 
@@ -299,12 +355,7 @@
                                     <div class="form-group">
                                         <label for="nombre">Nombre</label>
                                         <input type="text" class="form-control" name="nombre_facturar"
-                                            id="nombre_facturar" placeholder="">
-
-
-                                        @error('nombre_facturar')
-                                        <div>{{ $message }}</div>
-                                        @enderror
+                                            id="nombre_facturar_aporte" placeholder="">
                                     </div>
                                 </div>
 
@@ -312,12 +363,7 @@
                                     <div class="form-group">
                                         <label for="correo">Correo</label>
                                         <input type="mail" class="form-control" name="correo_facturar"
-                                            id="correo_facturar" placeholder="">
-
-
-                                        @error('correo_facturar')
-                                        <div>{{ $message }}</div>
-                                        @enderror
+                                            id="correo_facturar_aporte" placeholder="">
                                     </div>
                                 </div>
 
@@ -325,12 +371,7 @@
                                     <div class="form-group">
                                         <label for="direccion">Dirección</label>
                                         <input type="text" class="form-control" name="direccion_facturar"
-                                            id="direccion_facturar" placeholder="">
-
-
-                                        @error('direccion_facturar')
-                                        <div>{{ $message }}</div>
-                                        @enderror
+                                            id="direccion_facturar_aporte" placeholder="">
                                     </div>
                                 </div>
 
@@ -338,12 +379,7 @@
                                     <div class="form-group">
                                         <label for="telefono">Teléfono</label>
                                         <input type="text" class="form-control" name="telefono_facturar"
-                                            id="telefono_facturar" placeholder="">
-
-
-                                        @error('telefono_facturar')
-                                        <div>{{ $message }}</div>
-                                        @enderror
+                                            id="telefono_facturar_aporte" placeholder="">
                                     </div>
                                 </div>
 
@@ -351,108 +387,51 @@
                                     <div class="form-group">
                                         <label for="ciudad">Ciudad</label>
                                         <input type="text" class="form-control" name="ciudad_facturar"
-                                            id="ciudad_facturar" placeholder="">
-
-
-                                        @error('ciudad_facturar')
-                                        <div>{{ $message }}</div>
-                                        @enderror
+                                            id="ciudad_facturar_aporte" placeholder="">
                                     </div>
                                 </div>
 
                             </div>
-
-                            <!--
-                  <div class="form-group">
-                  <label for="forma de pago">Elija un medio de pago</label>
-                  <select required="" class="form-control" id="medio_pago" name="medio_pago">
-                  <option value=""></option>
-                  <option value="Efectivo">Efectivo</option>
-                  </select>
-                  </div> -->
 
                             <div class="form-group">
                                 <label for="observaciones">Observaciones</label>
-                                <textarea class="form-control" id="observaciones" name="observaciones"
-                                    rows="3"></textarea>
-
-                                @error('observaciones')
-                                <div>{{ $message }}</div>
-                                @enderror
+                                <textarea class="form-control" id="observaciones_aporte" name="observaciones" rows="3"></textarea>
                             </div>
-
-
-                            <!-- <div class="row" id="seccion_credito" style="display: none;">
-                                <div class="col-md-5 form-group ">
-                                    <div class="form-group">
-                                        <label for="cuota 1">Valor Cuota 1</label>
-                                        <input type="number" class="form-control credito" name="valor_1" id="cuota_1"
-                                            placeholder="">
-
-
-                                        @error('ciudad_facturar')
-                                        <div>{{ $message }}</div>
-                                        @enderror
-                                    </div>
-                                </div>
-
-                                <div class="col-md-5 form-group ">
-                                    <div class="form-group">
-                                        <label for="cuota 1">Fecha Cuota 1</label>
-                                        <input type="date" class="form-control credito" name="fecha_1" id="fecha_1"
-                                            placeholder="">
-                                    </div>
-                                </div>
-
-                                <div class="col-md-2 form-group ">
-                                    <label for="forma de pago">Pago</label>
-                                    <select class="form-control credito" id="pago_1" name="pago_1">
-                                        <option value="No">No</option>
-                                        <option value="Si">Si</option>
-                                    </select>
-                                </div>
-
-                                <div class="col-md-5 form-group ">
-                                    <div class="form-group">
-                                        <label for="cuota 2">Valor Cuota 2</label>
-                                        <input type="number" class="form-control credito" name="valor_2" id="cuota_2"
-                                            placeholder="">
-                                    </div>
-                                </div>
-
-                                <div class="col-md-5 form-group ">
-                                    <div class="form-group">
-                                        <label for="cuota 1">Fecha Cuota 2</label>
-                                        <input type="date" class="form-control credito" name="fecha_2" id="fecha_2"
-                                            placeholder="">
-                                    </div>
-                                </div>
-
-
-                                <div class="col-md-2 form-group ">
-                                    <label for="forma de pago">Pago</label>
-                                    <select class="form-control credito" id="pago_2" name="pago_2">
-                                        <option value="No">No</option>
-                                        <option value="Si">Si</option>
-                                    </select>
-                                </div>
-
-                            </div>
-
-                        </div> -->
 
                         </div>
 
+                        <div class="col-lg-12 col-md-12 col-sm-12 form-group" id="aporte_politicas"
+                            style="display:none">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" value="aceptado" name="politicas"
+                                    id="politicas_aporte" required="">
+                                <label class="form-check-label" for="defaultCheck1" style="text-align: justify;">
+                                    En mi calidad de titular de los datos suministrados en el presente formulario,
+                                    AUTORIZO a la Cámara de Comercio de Armenia y del Quindío para que éstos sean
+                                    incorporados en una base de datos y sean tratados con las finalidades descritas en
+                                    el Manual de Políticas de Protección de Datos de la entidad, el cual puede ser
+                                    consultado a través de www.camaraarmenia.org.co. De igual modo, declaro que conozco
+                                    tener derecho al acceso, corrección, supresión, revocación o reclamo por infracción
+                                    sobre mis datos, derechos que puedo ejercer remitiendo un mensaje a
+                                    juridico@camaraarmenia.org.co.<br><br>
+
+                                </label>
+                            </div>
+                        </div>
 
                         <div class="col-sm-offset-2 col-sm-10">
-                            <button type="submit" class="btn btn-primary" id="saveBtn" value="create">Enviar Información
-                            </button>
+                            <button type="submit" class="btn btn-primary" id="saveBtnAporte" value="create"
+                                style="display:none">Enviar Información</button>
                         </div>
 
                         <br>
 
                     </form>
 
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
                 </div>
 
             </div>
@@ -494,7 +473,7 @@
                             </select>
 
                             @error('solicitante')
-                            <div>{{ $message }}</div>
+                                <div>{{ $message }}</div>
                             @enderror
                         </div>
 
@@ -515,7 +494,7 @@
                                     </div>
 
                                     @error('nombre_apellido')
-                                    <div>{{ $message }}</div>
+                                        <div>{{ $message }}</div>
                                     @enderror
                                 </div>
 
@@ -527,7 +506,7 @@
 
 
                                         @error('identificacion')
-                                        <div>{{ $message }}</div>
+                                            <div>{{ $message }}</div>
                                         @enderror
                                     </div>
                                 </div>
@@ -535,12 +514,13 @@
                                 <div class="col-md-6 form-group">
                                     <div class="form-group">
                                         <label for="direccion">Dirección</label>
-                                        <input type="text" class="form-control" name="direccion_pn" id="direccion_pn"
-                                            placeholder="" oninput="this.value = this.value.toUpperCase()">
+                                        <input type="text" class="form-control" name="direccion_pn"
+                                            id="direccion_pn" placeholder=""
+                                            oninput="this.value = this.value.toUpperCase()">
 
 
                                         @error('direccion_pn')
-                                        <div>{{ $message }}</div>
+                                            <div>{{ $message }}</div>
                                         @enderror
                                     </div>
                                 </div>
@@ -548,12 +528,12 @@
                                 <div class="col-md-6 form-group">
                                     <div class="form-group">
                                         <label for="telefono">Teléfono</label>
-                                        <input type="number" class="form-control" name="telefono_pn" id="telefono_pn"
-                                            placeholder="">
+                                        <input type="number" class="form-control" name="telefono_pn"
+                                            id="telefono_pn" placeholder="">
 
 
                                         @error('telefono_pn')
-                                        <div>{{ $message }}</div>
+                                            <div>{{ $message }}</div>
                                         @enderror
                                     </div>
                                 </div>
@@ -567,7 +547,7 @@
                                             title="Por favor ingrese una dirección de correo válida.">
 
                                         @error('correo_pn')
-                                        <div>{{ $message }}</div>
+                                            <div>{{ $message }}</div>
                                         @enderror
                                     </div>
                                 </div>
@@ -588,7 +568,7 @@
 
 
                                         @error('motivo_pn')
-                                        <div>{{ $message }}</div>
+                                            <div>{{ $message }}</div>
                                         @enderror
 
                                     </div>
@@ -604,7 +584,7 @@
 
 
                                         @error('departamento_pn')
-                                        <div>{{ $message }}</div>
+                                            <div>{{ $message }}</div>
                                         @enderror
                                     </div>
                                 </div>
@@ -612,12 +592,13 @@
                                 <div class="col-md-6 form-group">
                                     <div class="form-group">
                                         <label for="municipio">Municipio</label>
-                                        <input type="text" class="form-control" id="municipio_pn" name="municipio_pn"
-                                            placeholder="" oninput="this.value = this.value.toUpperCase()">
+                                        <input type="text" class="form-control" id="municipio_pn"
+                                            name="municipio_pn" placeholder=""
+                                            oninput="this.value = this.value.toUpperCase()">
 
 
                                         @error('municipio_pn')
-                                        <div>{{ $message }}</div>
+                                            <div>{{ $message }}</div>
                                         @enderror
                                     </div>
                                 </div>
@@ -630,7 +611,7 @@
 
 
                                         @error('quien_pn')
-                                        <div>{{ $message }}</div>
+                                            <div>{{ $message }}</div>
                                         @enderror
                                     </div>
                                 </div>
@@ -649,11 +630,12 @@
                                 <div class="col-md-6 form-group">
                                     <div class="form-group">
                                         <label for="nombre_apellido">Razón Social</label>
-                                        <input type="text" class="form-control" name="razon_social" id="razon_social"
-                                            placeholder="" oninput="this.value = this.value.toUpperCase()">
+                                        <input type="text" class="form-control" name="razon_social"
+                                            id="razon_social" placeholder=""
+                                            oninput="this.value = this.value.toUpperCase()">
 
                                         @error('razon_social')
-                                        <div>{{ $message }}</div>
+                                            <div>{{ $message }}</div>
                                         @enderror
                                     </div>
                                 </div>
@@ -662,10 +644,11 @@
                                 <div class="col-md-6 form-group">
                                     <div class="form-group">
                                         <label for="identificacion">Nit</label>
-                                        <input type="number" class="form-control" name="nit" id="nit" placeholder="">
+                                        <input type="number" class="form-control" name="nit" id="nit"
+                                            placeholder="">
 
                                         @error('nit')
-                                        <div>{{ $message }}</div>
+                                            <div>{{ $message }}</div>
                                         @enderror
                                     </div>
                                 </div>
@@ -674,11 +657,12 @@
                                 <div class="col-md-6 form-group">
                                     <div class="form-group">
                                         <label for="direccion">Dirección</label>
-                                        <input type="text" class="form-control" name="direccion_pj" id="direccion_pj"
-                                            placeholder="" oninput="this.value = this.value.toUpperCase()">
+                                        <input type="text" class="form-control" name="direccion_pj"
+                                            id="direccion_pj" placeholder=""
+                                            oninput="this.value = this.value.toUpperCase()">
 
                                         @error('direccion_pj')
-                                        <div>{{ $message }}</div>
+                                            <div>{{ $message }}</div>
                                         @enderror
                                     </div>
                                 </div>
@@ -686,11 +670,11 @@
                                 <div class="col-md-6 form-group">
                                     <div class="form-group">
                                         <label for="telefono">Teléfono</label>
-                                        <input type="number" class="form-control" name="telefono_pj" id="telefono_pj"
-                                            placeholder="">
+                                        <input type="number" class="form-control" name="telefono_pj"
+                                            id="telefono_pj" placeholder="">
 
                                         @error('telefono_pj')
-                                        <div>{{ $message }}</div>
+                                            <div>{{ $message }}</div>
                                         @enderror
                                     </div>
                                 </div>
@@ -704,7 +688,7 @@
                                             title="Por favor ingrese una dirección de correo válida.">
 
                                         @error('correo_pj')
-                                        <div>{{ $message }}</div>
+                                            <div>{{ $message }}</div>
                                         @enderror
                                     </div>
                                 </div>
@@ -721,7 +705,7 @@
                                         </select>
 
                                         @error('motivo_pj')
-                                        <div>{{ $message }}</div>
+                                            <div>{{ $message }}</div>
                                         @enderror
                                     </div>
                                 </div>
@@ -735,7 +719,7 @@
                                             oninput="this.value = this.value.toUpperCase()">
 
                                         @error('departamento_pj')
-                                        <div>{{ $message }}</div>
+                                            <div>{{ $message }}</div>
                                         @enderror
                                     </div>
                                 </div>
@@ -743,11 +727,12 @@
                                 <div class="col-md-6 form-group">
                                     <div class="form-group">
                                         <label for="municipio">Municipio</label>
-                                        <input type="text" class="form-control" id="municipio_pj" name="municipio_pj"
-                                            placeholder="" oninput="this.value = this.value.toUpperCase()">
+                                        <input type="text" class="form-control" id="municipio_pj"
+                                            name="municipio_pj" placeholder=""
+                                            oninput="this.value = this.value.toUpperCase()">
 
                                         @error('municipio_pj')
-                                        <div>{{ $message }}</div>
+                                            <div>{{ $message }}</div>
                                         @enderror
                                     </div>
                                 </div>
@@ -759,7 +744,7 @@
                                             placeholder="" oninput="this.value = this.value.toUpperCase()">
 
                                         @error('quien_pj')
-                                        <div>{{ $message }}</div>
+                                            <div>{{ $message }}</div>
                                         @enderror
                                     </div>
                                 </div>
@@ -776,11 +761,12 @@
                                 <div class="col-md-6 form-group">
                                     <div class="form-group">
                                         <label for="dirigido">Dirigido a : </label>
-                                        <input required type="text" class="form-control" name="dirigido" id="dirigido"
-                                            placeholder="" oninput="this.value = this.value.toUpperCase()">
+                                        <input required type="text" class="form-control" name="dirigido"
+                                            id="dirigido" placeholder=""
+                                            oninput="this.value = this.value.toUpperCase()">
 
                                         @error('dirigido')
-                                        <div>{{ $message }}</div>
+                                            <div>{{ $message }}</div>
                                         @enderror
                                     </div>
                                 </div>
@@ -788,12 +774,12 @@
                                 <div class="col-md-6 form-group">
                                     <div class="form-group">
                                         <label for="direccion">Dirección</label>
-                                        <input required type="text" class="form-control" name="direccion_beneficiario"
-                                            id="direccion_beneficiario" placeholder=""
+                                        <input required type="text" class="form-control"
+                                            name="direccion_beneficiario" id="direccion_beneficiario" placeholder=""
                                             oninput="this.value = this.value.toUpperCase()">
 
                                         @error('direccion_beneficiario')
-                                        <div>{{ $message }}</div>
+                                            <div>{{ $message }}</div>
                                         @enderror
                                     </div>
                                 </div>
@@ -806,7 +792,7 @@
                                             oninput="this.value = this.value.toUpperCase()">
 
                                         @error('municipio_beneficiario')
-                                        <div>{{ $message }}</div>
+                                            <div>{{ $message }}</div>
                                         @enderror
                                     </div>
                                 </div>
@@ -819,7 +805,7 @@
                                             placeholder="" oninput="this.value = this.value.toUpperCase()">
 
                                         @error('departamento_beneficiario')
-                                        <div>{{ $message }}</div>
+                                            <div>{{ $message }}</div>
                                         @enderror
                                     </div>
                                 </div>
@@ -827,11 +813,11 @@
                                 <div class="col-md-6 form-group">
                                     <div class="form-group">
                                         <label for="telefono">Teléfono</label>
-                                        <input required type="number" class="form-control" name="telefono_beneficiario"
-                                            id="telefono_beneficiario" placeholder="">
+                                        <input required type="number" class="form-control"
+                                            name="telefono_beneficiario" id="telefono_beneficiario" placeholder="">
 
                                         @error('telefono_beneficiario')
-                                        <div>{{ $message }}</div>
+                                            <div>{{ $message }}</div>
                                         @enderror
                                     </div>
                                 </div>
@@ -854,10 +840,11 @@
                                     <div class="form-group">
                                         <label for="identificacion">Nit o Cedula</label>
                                         <input required="" type="text" class="form-control"
-                                            name="identificacion_facturar" id="identificacion_facturar" placeholder="">
+                                            name="identificacion_facturar" id="identificacion_facturar"
+                                            placeholder="">
 
                                         @error('identificacion_facturar')
-                                        <div>{{ $message }}</div>
+                                            <div>{{ $message }}</div>
                                         @enderror
                                     </div>
                                 </div>
@@ -865,13 +852,13 @@
                                 <div class="col-md-6 form-group">
                                     <div class="form-group">
                                         <label for="nombre">Nombre</label>
-                                        <input required="" type="text" class="form-control" name="nombre_facturar"
-                                            id="nombre_facturar" placeholder=""
+                                        <input required="" type="text" class="form-control"
+                                            name="nombre_facturar" id="nombre_facturar" placeholder=""
                                             oninput="this.value = this.value.toUpperCase()">
 
 
                                         @error('nombre_facturar')
-                                        <div>{{ $message }}</div>
+                                            <div>{{ $message }}</div>
                                         @enderror
                                     </div>
                                 </div>
@@ -884,7 +871,7 @@
 
 
                                         @error('correo_facturar')
-                                        <div>{{ $message }}</div>
+                                            <div>{{ $message }}</div>
                                         @enderror
                                     </div>
                                 </div>
@@ -892,13 +879,13 @@
                                 <div class="col-md-6 form-group">
                                     <div class="form-group">
                                         <label for="direccion">Dirección</label>
-                                        <input required="" type="text" class="form-control" name="direccion_facturar"
-                                            id="direccion_facturar" placeholder=""
+                                        <input required="" type="text" class="form-control"
+                                            name="direccion_facturar" id="direccion_facturar" placeholder=""
                                             oninput="this.value = this.value.toUpperCase()">
 
 
                                         @error('direccion_facturar')
-                                        <div>{{ $message }}</div>
+                                            <div>{{ $message }}</div>
                                         @enderror
                                     </div>
                                 </div>
@@ -906,12 +893,12 @@
                                 <div class="col-md-6 form-group">
                                     <div class="form-group">
                                         <label for="telefono">Teléfono</label>
-                                        <input required="" type="text" class="form-control" name="telefono_facturar"
-                                            id="telefono_facturar" placeholder="">
+                                        <input required="" type="text" class="form-control"
+                                            name="telefono_facturar" id="telefono_facturar" placeholder="">
 
 
                                         @error('telefono_facturar')
-                                        <div>{{ $message }}</div>
+                                            <div>{{ $message }}</div>
                                         @enderror
                                     </div>
                                 </div>
@@ -919,12 +906,12 @@
                                 <div class="col-md-6 form-group">
                                     <div class="form-group">
                                         <label for="ciudad">Ciudad</label>
-                                        <input required="" type="text" class="form-control" name="ciudad_facturar"
-                                            id="ciudad_facturar" placeholder=""
+                                        <input required="" type="text" class="form-control"
+                                            name="ciudad_facturar" id="ciudad_facturar" placeholder=""
                                             oninput="this.value = this.value.toUpperCase()">
 
                                         @error('ciudad_facturar')
-                                        <div>{{ $message }}</div>
+                                            <div>{{ $message }}</div>
                                         @enderror
 
                                     </div>
@@ -986,7 +973,7 @@
 
 
     <!-- ======= Services Section ======= -->
-    <section id="services" class="services" style="background: url({{ asset('img/2fondo.png')}});">
+    <section id="services" class="services" style="background: url({{ asset('img/2fondo.png') }});">
         <div id="row">
 
             <div class="row">
@@ -1051,7 +1038,7 @@
     <!-- End Services Section -->
 
     <!-- count section -->
-    <!-- <div id="pay" style="background: url({{ asset('img/Pagos_03.jpg')}}); no-repeat center center; background-size: cover;">
+    <!-- <div id="pay" style="background: url({{ asset('img/Pagos_03.jpg') }}); no-repeat center center; background-size: cover;">
             <div class="paypse">
                 <h2>Paga facilmente a través de PSE</h2>
                 <a href="https://payco.link/2555308" target="_blank"><img src="img/pse-seeklogo.png" href="" alt=""></a>
@@ -1067,7 +1054,7 @@
 
     <div id="pay" style="background: url('img/Pagos_03.jpg') no-repeat center center; background-size: cover;">
 
-       <!-- <div class="paypse">
+        <!-- <div class="paypse">
             <a href="https://payco.link/2555308" target="_blank">
                 <h2>Paga fácilmente a través de PSE</h2>
             </a>
@@ -1079,29 +1066,18 @@
                     de pagos</a>
             </div>
         </div> -->
-<!-- =====================================================================
+        <!-- =====================================================================
           ///////////   Este es su botón de Botón de pago ePayco   ///////////
          ===================================================================== -->
-         <form>
-            <script src='https://checkout.epayco.co/checkout.js'
-                data-epayco-key='50de1fa7490fc8e9d9166c56a73cc2a3' 
-                class='epayco-button' 
-                data-epayco-amount='100000' 
-                data-epayco-tax='0.00'  
-                data-epayco-tax-ico='0.00'               
-                data-epayco-tax-base='100000'
-                data-epayco-name='Planta Vida' 
-                data-epayco-description='Planta Vida' 
-                data-epayco-currency='cop'    
-                data-epayco-country='CO' 
-                data-epayco-test='false' 
-                data-epayco-external='true' 
-                data-epayco-response=''  
-                data-epayco-confirmation='' 
-                data-epayco-button='https://multimedia.epayco.co/dashboard/btns/btn7.png'> 
-            </script> 
+        <form>
+            <script src='https://checkout.epayco.co/checkout.js' data-epayco-key='50de1fa7490fc8e9d9166c56a73cc2a3'
+                class='epayco-button' data-epayco-amount='100000' data-epayco-tax='0.00' data-epayco-tax-ico='0.00'
+                data-epayco-tax-base='100000' data-epayco-name='Planta Vida' data-epayco-description='Planta Vida'
+                data-epayco-currency='cop' data-epayco-country='CO' data-epayco-test='false' data-epayco-external='true'
+                data-epayco-response='' data-epayco-confirmation=''
+                data-epayco-button='https://multimedia.epayco.co/dashboard/btns/btn7.png'></script>
         </form> <!-- ================================================================== -->
-        
+
         <div class="paycash">
             <a href="javascript:void(0)" class="enlace" data-target="mensaje">Transferencia bancaria</a>
             <div class="mensaje" id="mensaje">
@@ -1129,7 +1105,7 @@
 
     <!-- End count Section -->
 
-    <!-- 
+    <!--
     <div id="alerta">
     </div> -->
 
@@ -1177,7 +1153,7 @@
                     style="position: absolute; left: 0px; top: 0px;">
                     <div class="">
                         portfolio-wrap
-                        <img src="{{asset('img/Cuentas.jpeg')}}" class="img-fluid" alt="">
+                        <img src="{{ asset('img/Cuentas.jpeg') }}" class="img-fluid" alt="">
 
                     </div>
                 </div>
@@ -1185,7 +1161,7 @@
                 <div class="col-lg-4 col-md-6 portfolio-item filter-web"
                     style="position: absolute; left: 439.987px; top: 0px;">
                     <div class="">
-                        <img src="{{asset('img/portfolio-2.png')}}" class="img-fluid" alt="">
+                        <img src="{{ asset('img/portfolio-2.png') }}" class="img-fluid" alt="">
 
                     </div>
                 </div>
@@ -1194,7 +1170,7 @@
                  
                     style="position: absolute; left: 879.974px; top: 0px;">
                     <div class="">
-                        <img src="{{asset('img/portfolio.jpg')}}" class="img-fluid" alt="">
+                        <img src="{{ asset('img/portfolio.jpg') }}" class="img-fluid" alt="">
 
                     </div>
                 </div>
@@ -1231,7 +1207,7 @@
     <main id="main">
 
         <!-- ======= Frequently Asked Questions Section ======= -->
-        <section id="faq" class="faq section-bg" style="background: url({{ asset('img/2fondo.png')}});">
+        <section id="faq" class="faq section-bg" style="background: url({{ asset('img/2fondo.png') }});">
             <div class="faqcontainer">
                 <div class="container">
 
@@ -1242,8 +1218,8 @@
                     <div class="faq-list">
                         <ul>
                             <li data-aos="fade-up">
-                                <i class="bx bx-help-circle icon-help"></i> <a data-toggle="collapse" class="collapse"
-                                    href="#faq-list-1">¿Cómo se dónde está ubicado mi árbol? <i
+                                <i class="bx bx-help-circle icon-help"></i> <a data-toggle="collapse"
+                                    class="collapse" href="#faq-list-1">¿Cómo se dónde está ubicado mi árbol? <i
                                         class="bx bx-chevron-down icon-show"></i><i
                                         class="bx bx-chevron-up icon-close"></i></a>
                                 <div id="faq-list-1" class="collapse show" data-parent=".faq-list">
@@ -1255,9 +1231,9 @@
                             </li>
 
                             <li data-aos="fade-up" data-aos-delay="100">
-                                <i class="bx bx-help-circle icon-help"></i> <a data-toggle="collapse" href="#faq-list-2"
-                                    class="collapsed">¿Con cuántas personas puedo ir a visitar el árbol? <i
-                                        class="bx bx-chevron-down icon-show"></i><i
+                                <i class="bx bx-help-circle icon-help"></i> <a data-toggle="collapse"
+                                    href="#faq-list-2" class="collapsed">¿Con cuántas personas puedo ir a visitar el
+                                    árbol? <i class="bx bx-chevron-down icon-show"></i><i
                                         class="bx bx-chevron-up icon-close"></i></a>
                                 <div id="faq-list-2" class="collapse" data-parent=".faq-list">
                                     <p>
@@ -1267,8 +1243,9 @@
                             </li>
 
                             <li data-aos="fade-up" data-aos-delay="200">
-                                <i class="bx bx-help-circle icon-help"></i> <a data-toggle="collapse" href="#faq-list-3"
-                                    class="collapsed">¿Qué tengo que llevar para entrar al sitio donde se encuentra
+                                <i class="bx bx-help-circle icon-help"></i> <a data-toggle="collapse"
+                                    href="#faq-list-3" class="collapsed">¿Qué tengo que llevar para entrar al sitio
+                                    donde se encuentra
                                     ubicado
                                     el árbol? <i class="bx bx-chevron-down icon-show"></i><i
                                         class="bx bx-chevron-up icon-close"></i></a>
@@ -1282,9 +1259,9 @@
                             </li>
 
                             <li data-aos="fade-up" data-aos-delay="300">
-                                <i class="bx bx-help-circle icon-help"></i> <a data-toggle="collapse" href="#faq-list-4"
-                                    class="collapsed">¿Tiene algún costo la entrada a los sitios? <i
-                                        class="bx bx-chevron-down icon-show"></i><i
+                                <i class="bx bx-help-circle icon-help"></i> <a data-toggle="collapse"
+                                    href="#faq-list-4" class="collapsed">¿Tiene algún costo la entrada a los sitios?
+                                    <i class="bx bx-chevron-down icon-show"></i><i
                                         class="bx bx-chevron-up icon-close"></i></a>
                                 <div id="faq-list-4" class="collapse" data-parent=".faq-list">
                                     <p>
@@ -1294,8 +1271,8 @@
                             </li>
 
                             <li data-aos="fade-up" data-aos-delay="400">
-                                <i class="bx bx-help-circle icon-help"></i> <a data-toggle="collapse" href="#faq-list-5"
-                                    class="collapsed">¿Puedo ir a sembrar el árbol?<i
+                                <i class="bx bx-help-circle icon-help"></i> <a data-toggle="collapse"
+                                    href="#faq-list-5" class="collapsed">¿Puedo ir a sembrar el árbol?<i
                                         class="bx bx-chevron-down icon-show"></i><i
                                         class="bx bx-chevron-up icon-close"></i></a>
                                 <div id="faq-list-5" class="collapse" data-parent=".faq-list">
@@ -1308,9 +1285,9 @@
                             </li>
 
                             <li data-aos="fade-up" data-aos-delay="400">
-                                <i class="bx bx-help-circle icon-help"></i> <a data-toggle="collapse" href="#faq-list-6"
-                                    class="collapsed">¿Puedo llevar las cenizas de mi ser querido?<i
-                                        class="bx bx-chevron-down icon-show"></i><i
+                                <i class="bx bx-help-circle icon-help"></i> <a data-toggle="collapse"
+                                    href="#faq-list-6" class="collapsed">¿Puedo llevar las cenizas de mi ser
+                                    querido?<i class="bx bx-chevron-down icon-show"></i><i
                                         class="bx bx-chevron-up icon-close"></i></a>
                                 <div id="faq-list-6" class="collapse" data-parent=".faq-list">
                                     <p>
@@ -1374,7 +1351,7 @@
     </main><!-- End #main -->
 
     <!-- ======= Footer ======= -->
-    <footer id="footer" style="background: url({{ asset('img/2fondo.png')}});">
+    <footer id="footer" style="background: url({{ asset('img/2fondo.png') }});">
         <nav>
 
             <div class="container">
@@ -1389,364 +1366,468 @@
     <a href="#" class="back-to-top"><i class="icofont-simple-up"></i></a>
 
     <!-- Vendor JS Files -->
-    <script src="{{asset('js/jquery.min.js')}}"></script>
-    <script src="{{asset('js/bootstrap.bundle.min.js')}}"></script>
-    <script src="{{asset('js/jquery.easing.min.js')}}"></script>
-    <script src="{{asset('js/jquery.waypoints.min.js')}}"></script>
-    <script src="{{asset('js/counterup.min.js')}}"></script>
-    <script src="{{asset('js/isotope.pkgd.min.js')}}"></script>
-    <script src="{{asset('js/venobox.min.js')}}"></script>
-    <script src="{{asset('js/owl.carousel.min.js')}}"></script>
+    <script src="{{ asset('js/jquery.min.js') }}"></script>
+    <script src="{{ asset('js/bootstrap.bundle.min.js') }}"></script>
+    <script src="{{ asset('js/jquery.easing.min.js') }}"></script>
+    <script src="{{ asset('js/jquery.waypoints.min.js') }}"></script>
+    <script src="{{ asset('js/counterup.min.js') }}"></script>
+    <script src="{{ asset('js/isotope.pkgd.min.js') }}"></script>
+    <script src="{{ asset('js/venobox.min.js') }}"></script>
+    <script src="{{ asset('js/owl.carousel.min.js') }}"></script>
 
     <!-- Template Main JS File -->
-    <script src="{{asset('js/main.js')}}"></script>
+    <script src="{{ asset('js/main.js') }}"></script>
 
     <script>
-    window.addEventListener('scroll', function() {
-        var header = document.getElementById('header');
-        if (window.scrollY > 50) { // Cambia el valor de 50 si quieres que el efecto ocurra antes o después
-            header.classList.add('solid');
-        } else {
-            header.classList.remove('solid');
-        }
-    });
-
-    $.ajaxSetup({
-        headers: {
-            'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content')
-        }
-    });
-
-
-    $(document).on('change', '#solicitante', function(event) {
-
-
-        if ($("#solicitante option:selected").val() == 'pn') {
-            $('#persona_natural').show();
-            $('#beneficiario').show();
-            $('#pago').show();
-            $('#politicas').show();
-            $('#persona_juridica').hide();
-            $('#enviar_info').show();
-            $("#nombre_apellido").prop('required', true);
-            $("#identificacion").prop('required', true);
-            $("#direccion_pn").prop('required', true);
-            $("#telefono_pn").prop('required', true);
-            $("#correo_pn").prop('required', true);
-            $("#razon_social").prop('required', false);
-            $("#nit").prop('required', false);
-            $("#direccion_pj").prop('required', false);
-            $("#telefono_pj").prop('required', false);
-            $("#correo_pj").prop('required', false);
-
-
-
-        }
-
-        if ($("#solicitante option:selected").val() == 'pj') {
-
-            $('#persona_juridica').show();
-            $('#beneficiario').show();
-            $('#politicas').show();
-            $('#pago').show();
-            $('#persona_natural').hide();
-            $('#enviar_info').show();
-            $("#nombre_apellido").prop('required', false);
-            $("#identificacion").prop('required', false);
-            $("#direccion_pn").prop('required', false);
-            $("#telefono_pn").prop('required', false);
-            $("#correo_pn").prop('required', false);
-            $("#razon_social").prop('required', true);
-            $("#nit").prop('required', true);
-            $("#direccion_pj").prop('required', true);
-            $("#telefono_pj").prop('required', true);
-            $("#correo_pj").prop('required', true);
-            $("#motivo_pj").prop('required', true);
-
-        }
-
-        if ($("#solicitante option:selected").val() == '') {
-
-            $('#persona_juridica').hide();
-            $('#beneficiario').hide();
-            $('#persona_natural').hide();
-            $('#politicas').hide();
-            $('#pago').hide();
-        }
-
-
-
-    });
-
-
-
-    function enviar() {
-        var busqueda = $('#busqueda').val();
-
-        // Verificar si el usuario no ingresó nada
-        if (busqueda.trim() === '') {
-            Swal.fire({
-                icon: 'warning',
-                title: 'Campo vacío',
-                text: 'Por favor, escribe algo en el campo de búsqueda',
-                showConfirmButton: false,
-                timer: 3000 // Alerta desaparece después de 3 segundos
-            });
-            return; // Detener la ejecución de la función si no hay nada en la búsqueda
-        }
-
-        var url = "./buscar_seguimiento" + '/' + busqueda;
-
-        // Mostrar una alerta de "Cargando" antes de realizar la búsqueda
-        Swal.fire({
-            title: 'Cargando...',
-            text: 'Estamos procesando tu búsqueda',
-            allowOutsideClick: false, // Evita que el usuario cierre la alerta haciendo clic fuera
-            didOpen: () => {
-                Swal.showLoading(); // Mostrar un spinner de carga
+        window.addEventListener('scroll', function() {
+            var header = document.getElementById('header');
+            if (window.scrollY > 50) { // Cambia el valor de 50 si quieres que el efecto ocurra antes o después
+                header.classList.add('solid');
+            } else {
+                header.classList.remove('solid');
             }
         });
 
-        $('#alerta').html('');
-        $.get(url, function(data) {
+        $.ajaxSetup({
+            headers: {
+                'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content')
+            }
+        });
 
-            // Cerrar la alerta de "Cargando" antes de mostrar el resultado
-            Swal.close();
 
-            if (data == 0) {
+        $(document).on('change', '#solicitante', function(event) {
+
+
+            if ($("#solicitante option:selected").val() == 'pn') {
+                $('#persona_natural').show();
+                $('#beneficiario').show();
+                $('#pago').show();
+                $('#politicas').show();
+                $('#persona_juridica').hide();
+                $('#enviar_info').show();
+                $("#nombre_apellido").prop('required', true);
+                $("#identificacion").prop('required', true);
+                $("#direccion_pn").prop('required', true);
+                $("#telefono_pn").prop('required', true);
+                $("#correo_pn").prop('required', true);
+                $("#razon_social").prop('required', false);
+                $("#nit").prop('required', false);
+                $("#direccion_pj").prop('required', false);
+                $("#telefono_pj").prop('required', false);
+                $("#correo_pj").prop('required', false);
+
+
+
+            }
+
+            if ($("#solicitante option:selected").val() == 'pj') {
+
+                $('#persona_juridica').show();
+                $('#beneficiario').show();
+                $('#politicas').show();
+                $('#pago').show();
+                $('#persona_natural').hide();
+                $('#enviar_info').show();
+                $("#nombre_apellido").prop('required', false);
+                $("#identificacion").prop('required', false);
+                $("#direccion_pn").prop('required', false);
+                $("#telefono_pn").prop('required', false);
+                $("#correo_pn").prop('required', false);
+                $("#razon_social").prop('required', true);
+                $("#nit").prop('required', true);
+                $("#direccion_pj").prop('required', true);
+                $("#telefono_pj").prop('required', true);
+                $("#correo_pj").prop('required', true);
+                $("#motivo_pj").prop('required', true);
+
+            }
+
+            if ($("#solicitante option:selected").val() == '') {
+
+                $('#persona_juridica').hide();
+                $('#beneficiario').hide();
+                $('#persona_natural').hide();
+                $('#politicas').hide();
+                $('#pago').hide();
+            }
+
+
+
+        });
+
+
+
+        function enviar() {
+            var busqueda = $('#busqueda').val();
+
+            // Verificar si el usuario no ingresó nada
+            if (busqueda.trim() === '') {
                 Swal.fire({
-                    icon: 'error',
-                    title: 'Error',
-                    text: 'No hemos encontrado resultados para tu búsqueda',
+                    icon: 'warning',
+                    title: 'Campo vacío',
+                    text: 'Por favor, escribe algo en el campo de búsqueda',
                     showConfirmButton: false,
                     timer: 3000 // Alerta desaparece después de 3 segundos
                 });
-            } else {
-                $(location).prop('href', url);
+                return; // Detener la ejecución de la función si no hay nada en la búsqueda
             }
 
-        });
-    }
+            var url = "./buscar_seguimiento" + '/' + busqueda;
 
-    $("#formulario_solicitud").submit(function(e) {
-        e.preventDefault();
-
-
-        Swal.fire({
-            title: 'Cargando...',
-            text: 'Se estan enviando los datos.',
-            allowOutsideClick: false, // Evita que el usuario cierre la alerta haciendo clic fuera
-            didOpen: () => {
-                Swal.showLoading(); // Mostrar un spinner de carga
-            }
-        });
-
-        var formData = new FormData(document.getElementById("formulario_solicitud"));
-
-        $.ajax({
-            url: "{{route('solicitud.store')}}",
-            type: "post",
-            dataType: "html",
-            data: formData,
-            cache: false,
-            contentType: false,
-            processData: false,
-            destroy: true,
-            success: function(data) {
-
-                Swal.fire({
-                    title: '¡Enviado!',
-                    text: 'Ya estás próximo a obtener tu bono. En el correo recibirás información para continuar el proceso.',
-                    icon: 'success',
-                    confirmButtonText: 'Aceptar'
-                });
-
-                $('#modal_bono').modal('hide');
-                $('#formulario_solicitud').trigger("reset");
-               
-
-            },
-            error: function(data) {
-
-                Swal.fire({
-                    title: 'Error',
-                    text: 'Existen campos vacíos que no permiten el envío del formulario.',
-                    icon: 'error',
-                    confirmButtonText: 'Aceptar'
-                });
-            }
-        });
-
-    });
-
-
-    $("#formulario_solicitud_aporte").submit(function(e) {
-        e.preventDefault();
-
-        Swal.fire({
-            title: 'Cargando...',
-            text: 'Se estan enviando los datos.',
-            allowOutsideClick: false, // Evita que el usuario cierre la alerta haciendo clic fuera
-            didOpen: () => {
-                Swal.showLoading(); // Mostrar un spinner de carga
-            }
-        });
-
-        var formData = new FormData(document.getElementById("formulario_solicitud_aporte"));
-
-        $.ajax({
-            url: "{{route('solicitud.store')}}",
-            type: "post",
-            dataType: "html",
-            data: formData,
-            cache: false,
-            contentType: false,
-            processData: false,
-            destroy: true,
-            success: function(data) {
-
-
-                Swal.fire({
-                    title: '¡Enviado!',
-                    text: 'Ya estás próximo a obtener tu bono. En el correo recibirás información para continuar el proceso.',
-                    icon: 'success',
-                    confirmButtonText: 'Aceptar'
-                });
-
-                $('#modal_bono_aporte').modal('hide');
-                $('#formulario_solicitud_aporte').trigger("reset");
-
-                // alert(
-                //     'Ya estas próximo a obtener tu bono. En el correo recibirás información para continuar el proceso.'
-                // );
-
-            },
-            error: function(data) {
-
-                Swal.fire({
-                    title: 'Error',
-                    text: 'Existen cacmpos vaíos que no permiten el envío del formulario.',
-                    icon: 'error',
-                    confirmButtonText: 'Aceptar'
-                });
-                //alert('Existen campos vacios que no permite en envio del formulario');
-            }
-        });
-
-    });
-
-
-    $(document).ready(function() {
-        $('body').on('click', '.bono', function() {
-            var id = $(this).attr('id');
-
-            $('#solicitante').val('');
-            $('#enviar_info').hide();
-
-
-            console.log(solicitante);
-            $('#formulario_solicitud').trigger("reset");
-            $('#persona_juridica').hide();
-            $('#beneficiario').hide();
-            $('#persona_natural').hide();
-            $('#politicas').hide();
-            $('#pago').hide();
-
-
-
-
-            if (id == 'aporte') {
-
-                $('#modal_bono_aporte').modal('show');
-
-            } else {
-
-                $(document).on('change', '#solicitante', function(event) {
-
-                    var solicitante = $("#solicitante option:selected").val()
-
-
-                    if (id == 'celebracion' && solicitante == 'pn') {
-
-                        $("#motivo_pn").prop('required', true);
-                        $("#motivo_pj").prop('required', false);
-
-                    }
-
-                    if (id == 'celebracion' && solicitante == 'pj') {
-
-                        $("#motivo_pj").prop('required', true);
-                        $("#motivo_pn").prop('required', false);
-                    }
-
-
-                    if (id == 'celebracion') {
-                        $('.motivo').show();
-                        $('.tipo_bono').val('celebracion');
-                        $('.quien').hide();
-                    }
-
-
-                    if (id == 'condolencias') {
-
-                        $('.tipo_bono').val('Condolencias');
-                        $('.motivo').hide();
-                        $('.quien').show();
-
-                        $("#motivo_pj").prop('required', false);
-                        $("#motivo_pn").prop('required', false);
-                    }
-
-                });
-
-                $('#modal_bono').modal('show');
-
-            }
-
-        })
-    })
-
-    var enlaces = document.querySelectorAll('.enlace');
-    var mensajes = document.querySelectorAll('.mensaje');
-
-    enlaces.forEach(function(enlace) {
-        enlace.addEventListener('click', function() {
-            // Cerrar cualquier otro mensaje abierto
-            mensajes.forEach(function(mensaje) {
-                if (mensaje.id !== enlace.getAttribute('data-target')) {
-                    mensaje.classList.remove('active');
+            // Mostrar una alerta de "Cargando" antes de realizar la búsqueda
+            Swal.fire({
+                title: 'Cargando...',
+                text: 'Estamos procesando tu búsqueda',
+                allowOutsideClick: false, // Evita que el usuario cierre la alerta haciendo clic fuera
+                didOpen: () => {
+                    Swal.showLoading(); // Mostrar un spinner de carga
                 }
             });
 
-            // Mostrar/ocultar el mensaje relacionado con el enlace clickeado
-            var target = document.getElementById(enlace.getAttribute('data-target'));
-            if (target.classList.contains('active')) {
-                target.classList.remove('active');
-            } else {
-                target.classList.add('active');
+            $('#alerta').html('');
+            $.get(url, function(data) {
+
+                // Cerrar la alerta de "Cargando" antes de mostrar el resultado
+                Swal.close();
+
+                if (data == 0) {
+                    Swal.fire({
+                        icon: 'error',
+                        title: 'Error',
+                        text: 'No hemos encontrado resultados para tu búsqueda',
+                        showConfirmButton: false,
+                        timer: 3000 // Alerta desaparece después de 3 segundos
+                    });
+                } else {
+                    $(location).prop('href', url);
+                }
+
+            });
+        }
+
+        $("#formulario_solicitud").submit(function(e) {
+            e.preventDefault();
+
+
+            Swal.fire({
+                title: 'Cargando...',
+                text: 'Se estan enviando los datos.',
+                allowOutsideClick: false, // Evita que el usuario cierre la alerta haciendo clic fuera
+                didOpen: () => {
+                    Swal.showLoading(); // Mostrar un spinner de carga
+                }
+            });
+
+            var formData = new FormData(document.getElementById("formulario_solicitud"));
+
+            $.ajax({
+                url: "{{ route('solicitud.store') }}",
+                type: "post",
+                dataType: "html",
+                data: formData,
+                cache: false,
+                contentType: false,
+                processData: false,
+                destroy: true,
+                success: function(data) {
+
+                    Swal.fire({
+                        title: '¡Enviado!',
+                        text: 'Ya estás próximo a obtener tu bono. En el correo recibirás información para continuar el proceso.',
+                        icon: 'success',
+                        confirmButtonText: 'Aceptar'
+                    });
+
+                    $('#modal_bono').modal('hide');
+                    $('#formulario_solicitud').trigger("reset");
+
+
+                },
+                error: function(data) {
+
+                    Swal.fire({
+                        title: 'Error',
+                        text: 'Existen campos vacíos que no permiten el envío del formulario.',
+                        icon: 'error',
+                        confirmButtonText: 'Aceptar'
+                    });
+                }
+            });
+
+        });
+
+
+        $("#formulario_solicitud_aporte").submit(function(e) {
+            e.preventDefault();
+
+            Swal.fire({
+                title: 'Cargando...',
+                text: 'Se estan enviando los datos.',
+                allowOutsideClick: false, // Evita que el usuario cierre la alerta haciendo clic fuera
+                didOpen: () => {
+                    Swal.showLoading(); // Mostrar un spinner de carga
+                }
+            });
+
+            var formData = new FormData(document.getElementById("formulario_solicitud_aporte"));
+
+            $.ajax({
+                url: "{{ route('solicitud.store') }}",
+                type: "post",
+                dataType: "html",
+                data: formData,
+                cache: false,
+                contentType: false,
+                processData: false,
+                destroy: true,
+                success: function(data) {
+
+
+                    Swal.fire({
+                        title: '¡Enviado!',
+                        text: 'Ya estás próximo a obtener tu bono. En el correo recibirás información para continuar el proceso.',
+                        icon: 'success',
+                        confirmButtonText: 'Aceptar'
+                    });
+
+                    $('#modal_bono_aporte').modal('hide');
+                    $('#formulario_solicitud_aporte').trigger("reset");
+
+                    // alert(
+                    //     'Ya estas próximo a obtener tu bono. En el correo recibirás información para continuar el proceso.'
+                    // );
+
+                },
+                error: function(data) {
+
+                    Swal.fire({
+                        title: 'Error',
+                        text: 'Existen cacmpos vaíos que no permiten el envío del formulario.',
+                        icon: 'error',
+                        confirmButtonText: 'Aceptar'
+                    });
+                    //alert('Existen campos vacios que no permite en envio del formulario');
+                }
+            });
+
+        });
+
+
+        $(document).ready(function() {
+            $('body').on('click', '.bono', function() {
+                var id = $(this).attr('id');
+
+                $('#solicitante').val('');
+                $('#enviar_info').hide();
+
+
+                console.log(solicitante);
+                $('#formulario_solicitud').trigger("reset");
+                $('#persona_juridica').hide();
+                $('#beneficiario').hide();
+                $('#persona_natural').hide();
+                $('#politicas').hide();
+                $('#pago').hide();
+
+
+
+
+                /* if (id == 'aporte') {
+
+                    $('#modal_bono_aporte').modal('show'); */
+                if (id == 'aporte') {
+
+                    // Reset del formulario y selector
+                    $('#formulario_solicitud_aporte').trigger("reset");
+                    $('#solicitante_aporte').val('');
+                    $('#solicitante_aporte').prop('selectedIndex', 0);
+
+                    // Ocultar todo
+                    $('#aporte_persona_natural').hide();
+                    $('#aporte_persona_juridica').hide();
+                    $('#aporte_facturar').hide();
+                    $('#aporte_politicas').hide();
+                    $('#saveBtnAporte').hide();
+
+                    // Quitar required
+                    $("#nombre_apellido_aporte").prop('required', false);
+                    $("#identificacion_aporte").prop('required', false);
+                    $("#direccion_pn_aporte").prop('required', false);
+                    $("#telefono_pn_aporte").prop('required', false);
+                    $("#correo_pn_aporte").prop('required', false);
+                    $("#razon_social_aporte").prop('required', false);
+                    $("#nit_aporte").prop('required', false);
+                    $("#direccion_pj_aporte").prop('required', false);
+                    $("#telefono_pj_aporte").prop('required', false);
+                    $("#correo_pj_aporte").prop('required', false);
+                    $("#fecha_expedicion_aporte").prop('required', false);
+                    $("#cantidad_arboles_aporte").prop('required', false);
+                    $("#fecha_expedicion_pj_aporte").prop('required', false);
+                    $("#cantidad_arboles_pj_aporte").prop('required', false);
+
+                    $('#modal_bono_aporte').modal('show');
+
+                } else {
+
+                    $(document).on('change', '#solicitante', function(event) {
+
+                        var solicitante = $("#solicitante option:selected").val()
+
+
+                        if (id == 'celebracion' && solicitante == 'pn') {
+
+                            $("#motivo_pn").prop('required', true);
+                            $("#motivo_pj").prop('required', false);
+
+                        }
+
+                        if (id == 'celebracion' && solicitante == 'pj') {
+
+                            $("#motivo_pj").prop('required', true);
+                            $("#motivo_pn").prop('required', false);
+                        }
+
+
+                        if (id == 'celebracion') {
+                            $('.motivo').show();
+                            $('.tipo_bono').val('celebracion');
+                            $('.quien').hide();
+                        }
+
+
+                        if (id == 'condolencias') {
+
+                            $('.tipo_bono').val('Condolencias');
+                            $('.motivo').hide();
+                            $('.quien').show();
+
+                            $("#motivo_pj").prop('required', false);
+                            $("#motivo_pn").prop('required', false);
+                        }
+
+                    });
+
+                    $('#modal_bono').modal('show');
+
+                }
+
+            })
+        })
+
+        // Selector PN/PJ para Bono Aporte Ambiental
+        $(document).on('change', '#solicitante_aporte', function(event) {
+
+            if ($("#solicitante_aporte option:selected").val() == 'pn') {
+
+                $('#aporte_persona_natural').show();
+                $('#aporte_persona_juridica').hide();
+                $('#aporte_facturar').show();
+                $('#saveBtnAporte').show();
+                $('#aporte_politicas').show();
+
+                // Requeridos PN
+                $("#nombre_apellido_aporte").prop('required', true);
+                $("#identificacion_aporte").prop('required', true);
+                $("#direccion_pn_aporte").prop('required', true);
+                $("#telefono_pn_aporte").prop('required', true);
+                $("#fecha_expedicion_aporte").prop('required', true);
+                $("#cantidad_arboles_aporte").prop('required', true);
+
+
+
+                // No requeridos PJ
+                $("#razon_social_aporte").prop('required', false);
+                $("#nit_aporte").prop('required', false);
+                $("#direccion_pj_aporte").prop('required', false);
+                $("#telefono_pj_aporte").prop('required', false);
+                $("#correo_pj_aporte").prop('required', false);
+                $("#fecha_expedicion_pj_aporte").prop('required', false);
+                $("#cantidad_arboles_pj_aporte").prop('required', false);
+            }
+
+            if ($("#solicitante_aporte option:selected").val() == 'pj') {
+
+                $('#aporte_persona_juridica').show();
+                $('#aporte_persona_natural').hide();
+                $('#aporte_facturar').show();
+                $('#saveBtnAporte').show();
+                $('#aporte_politicas').show();
+
+                // No requeridos PN
+                $("#nombre_apellido_aporte").prop('required', false);
+                $("#identificacion_aporte").prop('required', false);
+                $("#direccion_pn_aporte").prop('required', false);
+                $("#telefono_pn_aporte").prop('required', false);
+                $("#correo_pn_aporte").prop('required', false);
+                $("#fecha_expedicion_aporte").prop('required', false);
+                $("#cantidad_arboles_aporte").prop('required', false);
+
+                // Requeridos PJ
+                $("#razon_social_aporte").prop('required', true);
+                $("#nit_aporte").prop('required', true);
+                $("#direccion_pj_aporte").prop('required', true);
+                $("#telefono_pj_aporte").prop('required', true);
+                $("#correo_pj_aporte").prop('required', true);
+                $("#fecha_expedicion_pj_aporte").prop('required', true);
+                $("#cantidad_arboles_pj_aporte").prop('required', true);
+            }
+
+            if ($("#solicitante_aporte option:selected").val() == '') {
+
+                $('#aporte_persona_juridica').hide();
+                $('#aporte_persona_natural').hide();
+                $('#aporte_facturar').hide();
+                $('#saveBtnAporte').hide();
+                $('#aporte_politicas').hide();
+                $("#fecha_expedicion_aporte").prop('required', false);
+                $("#cantidad_arboles_aporte").prop('required', false);
+                $("#fecha_expedicion_pj_aporte").prop('required', false);
+                $("#cantidad_arboles_pj_aporte").prop('required', false);
             }
         });
-    });
 
-    function initMap() {
-        var location = {
-            lat: 4.5445612,
-            lng: -75.6826435
-        };
-        var map = new google.maps.Map(document.getElementById('map'), {
-            zoom: 16,
-            center: location
+
+
+        var enlaces = document.querySelectorAll('.enlace');
+        var mensajes = document.querySelectorAll('.mensaje');
+
+        enlaces.forEach(function(enlace) {
+            enlace.addEventListener('click', function() {
+                // Cerrar cualquier otro mensaje abierto
+                mensajes.forEach(function(mensaje) {
+                    if (mensaje.id !== enlace.getAttribute('data-target')) {
+                        mensaje.classList.remove('active');
+                    }
+                });
+
+                // Mostrar/ocultar el mensaje relacionado con el enlace clickeado
+                var target = document.getElementById(enlace.getAttribute('data-target'));
+                if (target.classList.contains('active')) {
+                    target.classList.remove('active');
+                } else {
+                    target.classList.add('active');
+                }
+            });
         });
-        var marker = new google.maps.Marker({
-            position: location,
-            map: map
-        });
-    }
+
+        function initMap() {
+            var location = {
+                lat: 4.5445612,
+                lng: -75.6826435
+            };
+            var map = new google.maps.Map(document.getElementById('map'), {
+                zoom: 16,
+                center: location
+            });
+            var marker = new google.maps.Marker({
+                position: location,
+                map: map
+            });
+        }
     </script>
 
     <script async
-        src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCp7_BZ78H-HE82o0Clqq9AZSQBeP_bLWY&callback=initMap">
-    </script>
+        src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCp7_BZ78H-HE82o0Clqq9AZSQBeP_bLWY&callback=initMap"></script>
 
 
 </body>

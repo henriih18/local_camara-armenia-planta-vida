@@ -19,5 +19,5 @@ Route::middleware('auth:api')->get('/user', function (Request $request) {
 });
 
 
-Route::post('/solicitud', [SolicitudController::class, 'store'])
-    ->withoutMiddleware([\App\Http\Middleware\VerifyCsrfToken::class]);
+/* Route::post('/solicitud', [SolicitudController::class, 'store'])
+    ->withoutMiddleware([\App\Http\Middleware\VerifyCsrfToken::class]); */
